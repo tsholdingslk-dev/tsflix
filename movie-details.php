@@ -205,7 +205,7 @@ $pageTitle = $movie['title'];
                     <div class="relative group">
                         <div class="absolute -inset-10 bg-brand/20 blur-[100px] rounded-full group-hover:bg-brand/30 transition duration-1000"></div>
                         <div class="relative bg-card p-4 rounded-[3.5rem] border border-white/10 shadow-2xl overflow-hidden">
-                            <img src="<?php echo $movie['thumbnail_url']; ?>" class="rounded-[2.5rem] w-full h-full object-cover">
+                            <img src="<?php echo $movie['thumbnail_url']; ?>" class="rounded-[2.5rem] w-full h-auto max-h-[75vh] object-contain mx-auto">
                             <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition duration-500"></div>
                         </div>
                         
