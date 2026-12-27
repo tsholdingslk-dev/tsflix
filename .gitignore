@@ -1,0 +1,20 @@
+# ZIP Archives and Backups
+*.zip
+*.tar.gz
+*.tgz
+*.rar
+tsflix_backup.sql
+
+# Environment / Configurations
+# config.php
+
+# PHP logs and cache files
+error_log
+cache/
+uploads/
+
+# OS/IDE files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,221 @@
+/* Tamil Font Support CSS */
+/* Import Tamil fonts from Google Fonts */
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Hind+Madurai:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Arima+Madurai:wght@100;200;300;400;500;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lohit+Tamil:wght@400&display=swap');
+
+/* Global Font Override for Tamil Compatibility */
+body, html, .font-sans {
+    font-family: 'Outfit', 'Arima Madurai', 'Noto Sans Tamil', 'Hind Madurai', 'Lohit Tamil', sans-serif !important;
+}
+
+/* Tamil font stack */
+.tamil-text {
+    font-family: 'Arima Madurai', 'Noto Sans Tamil', 'Hind Madurai', 'Lohit Tamil', sans-serif;
+    font-display: swap;
+    line-height: 1.6;
+}
+
+/* Tamil headings */
+.tamil-heading {
+    font-family: 'Noto Sans Tamil', 'Hind Madurai', 'Lohit Tamil', sans-serif;
+    font-weight: 600;
+    font-size: 1.2em;
+    line-height: 1.4;
+}
+
+/* Tamil body text */
+.tamil-body {
+    font-family: 'Noto Sans Tamil', 'Hind Madurai', 'Lohit Tamil', sans-serif;
+    font-weight: 400;
+    font-size: 1em;
+    line-height: 1.6;
+}
+
+/* Tamil small text */
+.tamil-small {
+    font-family: 'Noto Sans Tamil', 'Hind Madurai', 'Lohit Tamil', sans-serif;
+    font-weight: 400;
+    font-size: 0.9em;
+    line-height: 1.5;
+}
+
+/* Tamil bold text */
+.tamil-bold {
+    font-family: 'Noto Sans Tamil', 'Hind Madurai', 'Lohit Tamil', sans-serif;
+    font-weight: 700;
+}
+
+/* Tamil italic text */
+.tamil-italic {
+    font-family: 'Noto Sans Tamil', 'Hind Madurai', 'Lohit Tamil', sans-serif;
+    font-style: italic;
+}
+
+/* Movie title styling with Tamil support */
+.movie-title {
+    font-family: 'Noto Sans Tamil', 'Hind Madurai', 'Lohit Tamil', 'Tamil Sangam MN', 'Latha', 'Vijaya', 'KodchiangUPC', 'Arial Unicode MS', sans-serif;
+    font-weight: 600;
+    font-size: 1.1em;
+    line-height: 1.3;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+/* Movie description with Tamil support */
+.movie-description {
+    font-family: 'Noto Sans Tamil', 'Hind Madurai', 'Lohit Tamil', 'Tamil Sangam MN', 'Latha', 'Vijaya', 'KodchiangUPC', 'Arial Unicode MS', sans-serif;
+    font-weight: 400;
+    font-size: 0.9em;
+    line-height: 1.5;
+    color: #666;
+    margin-bottom: 0.5rem;
+}
+
+/* Tamil text in cards */
+.card-title.tamil {
+    font-family: 'Noto Sans Tamil', 'Hind Madurai', 'Lohit Tamil', sans-serif;
+    font-weight: 600;
+}
+
+.card-text.tamil {
+    font-family: 'Noto Sans Tamil', 'Hind Madurai', 'Lohit Tamil', sans-serif;
+    font-weight: 400;
+}
+
+/* Tamil text in modals */
+.modal-title.tamil {
+    font-family: 'Noto Sans Tamil', 'Hind Madurai', 'Lohit Tamil', sans-serif;
+    font-weight: 600;
+}
+
+.modal-body.tamil {
+    font-family: 'Noto Sans Tamil', 'Hind Madurai', 'Lohit Tamil', sans-serif;
+    font-weight: 400;
+}
+
+/* Tamil text in forms */
+.form-label.tamil {
+    font-family: 'Noto Sans Tamil', 'Hind Madurai', 'Lohit Tamil', sans-serif;
+    font-weight: 500;
+}
+
+.form-control.tamil {
+    font-family: 'Noto Sans Tamil', 'Hind Madurai', 'Lohit Tamil', sans-serif;
+    font-weight: 400;
+}
+
+/* Tamil text in buttons */
+.btn.tamil {
+    font-family: 'Noto Sans Tamil', 'Hind Madurai', 'Lohit Tamil', sans-serif;
+    font-weight: 500;
+}
+
+/* Tamil text in badges */
+.badge.tamil {
+    font-family: 'Noto Sans Tamil', 'Hind Madurai', 'Lohit Tamil', sans-serif;
+    font-weight: 500;
+}
+
+/* Tamil text in navigation */
+.nav-link.tamil {
+    font-family: 'Noto Sans Tamil', 'Hind Madurai', 'Lohit Tamil', sans-serif;
+    font-weight: 500;
+}
+
+/* Tamil text in breadcrumbs */
+.breadcrumb.tamil {
+    font-family: 'Noto Sans Tamil', 'Hind Madurai', 'Lohit Tamil', sans-serif;
+    font-weight: 400;
+}
+
+/* Tamil text in alerts */
+.alert.tamil {
+    font-family: 'Noto Sans Tamil', 'Hind Madurai', 'Lohit Tamil', sans-serif;
+    font-weight: 400;
+}
+
+/* Tamil text in tables */
+.table.tamil {
+    font-family: 'Noto Sans Tamil', 'Hind Madurai', 'Lohit Tamil', sans-serif;
+    font-weight: 400;
+}
+
+/* Tamil text in pagination */
+.pagination.tamil {
+    font-family: 'Noto Sans Tamil', 'Hind Madurai', 'Lohit Tamil', sans-serif;
+    font-weight: 500;
+}
+
+/* Responsive Tamil text */
+@media (max-width: 768px) {
+    .tamil-text, .tamil-body, .movie-description {
+        font-size: 0.9em;
+    }
+    
+    .tamil-heading, .movie-title {
+        font-size: 1.1em;
+    }
+}
+
+@media (max-width: 576px) {
+    .tamil-text, .tamil-body, .movie-description {
+        font-size: 0.85em;
+    }
+    
+    .tamil-heading, .movie-title {
+        font-size: 1em;
+    }
+}
+
+/* Tamil text with proper spacing */
+.tamil-text p {
+    margin-bottom: 0.5rem;
+}
+
+.tamil-text h1, .tamil-text h2, .tamil-text h3, .tamil-text h4, .tamil-text h5, .tamil-text h6 {
+    font-family: 'Noto Sans Tamil', 'Hind Madurai', 'Lohit Tamil', sans-serif;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+}
+
+/* Tamil text in lists */
+.tamil-text ul, .tamil-text ol {
+    font-family: 'Noto Sans Tamil', 'Hind Madurai', 'Lohit Tamil', sans-serif;
+    font-weight: 400;
+}
+
+.tamil-text li {
+    margin-bottom: 0.25rem;
+}
+
+/* Tamil text in blockquotes */
+.tamil-text blockquote {
+    font-family: 'Noto Sans Tamil', 'Hind Madurai', 'Lohit Tamil', sans-serif;
+    font-weight: 400;
+    font-style: italic;
+    border-left: 3px solid #007bff;
+    padding-left: 1rem;
+    margin: 1rem 0;
+}
+
+/* Tamil text in code */
+.tamil-text code {
+    font-family: 'Noto Sans Tamil', 'Hind Madurai', 'Lohit Tamil', monospace;
+    font-weight: 400;
+    background-color: #f8f9fa;
+    padding: 0.2rem 0.4rem;
+    border-radius: 0.25rem;
+}
+
+/* Tamil text in pre */
+.tamil-text pre {
+    font-family: 'Noto Sans Tamil', 'Hind Madurai', 'Lohit Tamil', monospace;
+    font-weight: 400;
+    background-color: #f8f9fa;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    overflow-x: auto;
+}

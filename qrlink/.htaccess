@@ -1,0 +1,8 @@
+RewriteEngine On
+
+# Redirect /v/ID to view.php?id=ID
+RewriteRule ^v/([a-zA-Z0-9_-]+)$ view.php?id=$1 [QSA,L]
+
+# For style-view.css when accessed via /v/...
+RewriteRule ^v/style-view\.css$ style-view.css [L]
+RewriteRule ^v/(uploads/.*)$ $1 [L]

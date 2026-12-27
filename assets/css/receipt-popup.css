@@ -1,0 +1,339 @@
+/* Receipt Popup Styles */
+.receipt-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+.receipt-overlay.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.receipt-popup {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    max-width: 400px;
+    width: 90%;
+    max-height: 90vh;
+    overflow-y: auto;
+    transform: scale(0.8);
+    transition: transform 0.3s ease;
+}
+
+.receipt-overlay.show .receipt-popup {
+    transform: scale(1);
+}
+
+.receipt-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 20px;
+    border-radius: 15px 15px 0 0;
+    text-align: center;
+    position: relative;
+}
+
+.receipt-logo {
+    width: 50px;
+    height: 50px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 10px;
+    font-size: 24px;
+}
+
+.receipt-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.receipt-subtitle {
+    font-size: 14px;
+    opacity: 0.9;
+    margin: 5px 0 0;
+}
+
+.receipt-date {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 12px;
+    opacity: 0.9;
+}
+
+.receipt-body {
+    padding: 25px;
+}
+
+.receipt-section-title {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    margin: 0 0 15px;
+    text-align: center;
+}
+
+.receipt-details {
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.receipt-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    padding: 8px 0;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.receipt-row:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.receipt-label {
+    font-weight: 500;
+    color: #666;
+    font-size: 14px;
+}
+
+.receipt-value {
+    font-weight: 600;
+    color: #333;
+    font-size: 14px;
+}
+
+.receipt-status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.receipt-status.success {
+    background: #d4edda;
+    color: #155724;
+}
+
+.receipt-status.failed {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.receipt-status.processing {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.receipt-amount {
+    font-size: 18px;
+    font-weight: bold;
+    color: #28a745;
+}
+
+.receipt-support {
+    text-align: center;
+    color: #666;
+    font-size: 12px;
+    margin: 15px 0;
+    padding: 10px;
+    background: #f8f9fa;
+    border-radius: 8px;
+}
+
+.receipt-footer {
+    border-top: 2px solid #e9ecef;
+    padding: 15px 0 0;
+    text-align: center;
+    font-size: 11px;
+    color: #666;
+    line-height: 1.4;
+}
+
+.receipt-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.receipt-btn {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    text-align: center;
+    display: inline-block;
+}
+
+.receipt-btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.receipt-btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.receipt-btn-secondary {
+    background: #6c757d;
+    color: white;
+}
+
+.receipt-btn-secondary:hover {
+    background: #5a6268;
+    transform: translateY(-2px);
+}
+
+.receipt-close {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    color: white;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.receipt-close:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(1.1);
+}
+
+/* Error Popup Styles */
+.error-popup {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    max-width: 350px;
+    width: 90%;
+    transform: scale(0.8);
+    transition: transform 0.3s ease;
+}
+
+.error-popup.show {
+    transform: scale(1);
+}
+
+.error-header {
+    background: linear-gradient(135deg, #dc3545 0%, #c82333 100%);
+    color: white;
+    padding: 20px;
+    border-radius: 15px 15px 0 0;
+    text-align: center;
+    position: relative;
+}
+
+.error-icon {
+    width: 50px;
+    height: 50px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 10px;
+    font-size: 24px;
+}
+
+.error-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.error-body {
+    padding: 25px;
+    text-align: center;
+}
+
+.error-message {
+    color: #dc3545;
+    font-weight: 600;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.error-details {
+    background: #f8d7da;
+    color: #721c24;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+    .receipt-popup,
+    .error-popup {
+        width: 95%;
+        margin: 10px;
+    }
+    
+    .receipt-body,
+    .error-body {
+        padding: 20px;
+    }
+    
+    .receipt-actions {
+        flex-direction: column;
+    }
+    
+    .receipt-btn {
+        margin-bottom: 10px;
+    }
+}
+
+/* Animation for receipt printing effect */
+@keyframes receiptPrint {
+    0% {
+        transform: scale(0.8) rotateY(90deg);
+        opacity: 0;
+    }
+    50% {
+        transform: scale(0.9) rotateY(45deg);
+        opacity: 0.5;
+    }
+    100% {
+        transform: scale(1) rotateY(0deg);
+        opacity: 1;
+    }
+}
+
+.receipt-popup.print-animation {
+    animation: receiptPrint 0.6s ease-out;
+}
