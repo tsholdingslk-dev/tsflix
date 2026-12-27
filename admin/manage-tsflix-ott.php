@@ -613,8 +613,13 @@ $pageTitle = 'TSFlix OTT Settings';
                     </div>
 
                     <div class="col-span-full">
-                        <label class="block text-sm font-semibold text-gray-700 mb-1">Thumbnail URL</label>
+                        <label class="block text-sm font-semibold text-gray-700 mb-1">Thumbnail URL (Portrait Poster)</label>
                         <input type="url" name="thumbnail_url" id="movieThumbnail" class="w-full rounded-lg border-gray-300 border p-2.5 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition" placeholder="https://example.com/poster.jpg">
+                    </div>
+
+                    <div class="col-span-full">
+                        <label class="block text-sm font-semibold text-gray-700 mb-1">Homepage Slider Banner URL <span class="text-xs font-normal text-purple-600">(Recommended: 1920×1080 / 16:9 Wide)</span></label>
+                        <input type="url" name="hero_banner_url" id="movieHeroBannerUrl" class="w-full rounded-lg border-gray-300 border p-2.5 focus:border-purple-500 focus:ring-1 focus:ring-purple-500 outline-none transition" placeholder="https://example.com/wide-banner.jpg">
                     </div>
 
                     <div>
