@@ -5,7 +5,13 @@ header('Content-Type: text/html; charset=UTF-8');
 $isLocal = in_array($_SERVER['HTTP_HOST'] ?? 'localhost', ['localhost', '127.0.0.1']);
 
 // Database Configuration
-if ($isLocal) {
+if (getenv('MYSQLHOST')) {
+    define('DB_HOST', getenv('MYSQLHOST'));
+    define('DB_PORT', getenv('MYSQLPORT') ?: '3306');
+    define('DB_NAME', getenv('MYSQLDATABASE') ?: 'railway');
+    define('DB_USER', getenv('MYSQLUSER') ?: 'root');
+    define('DB_PASS', getenv('MYSQLPASSWORD') ?: '');
+} elseif ($isLocal) {
     define('DB_HOST', 'localhost');
     define('DB_PORT', '3306');
     define('DB_NAME', 'tsflix');
@@ -28,8 +34,9 @@ if ($isLocal) {
     // Localhost XAMPP
     define('APP_URL', 'http://localhost/tsflix');
 } else {
-    // Production
-    define('APP_URL', 'https://tsflix.net');
+    // Production (Railway or custom domain)
+    $scheme = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') || (($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '') === 'https') ? 'https' : 'http';
+    define('APP_URL', $scheme . '://' . ($_SERVER['HTTP_HOST'] ?? 'tsflix.net'));
 }
 
 // Security
