@@ -70,8 +70,9 @@ $pageTitle = "Premium Tamil OTT";
         .hero-side-gradient { background: linear-gradient(to right, #000 0%, transparent 100%); }
         .btn-brand { background-color: #E50914; transition: all 0.3s; }
         .btn-brand:hover { background-color: #f40612; transform: scale(1.05); }
-        .movie-card { transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
-        .movie-card:hover { transform: scale(1.08); z-index: 20; box-shadow: 0 20px 40px rgba(0,0,0,0.5); }
+        .movie-card { transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); scroll-snap-align: start; }
+        .movie-card:hover { transform: scale(1.06) translateY(-4px); z-index: 20; box-shadow: 0 20px 40px rgba(229, 9, 20, 0.25); }
+        .glass-card { background: rgba(18, 18, 18, 0.75); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.08); }
         .section-title::before { content: ''; display: inline-block; width: 4px; height: 24px; background: #E50914; margin-right: 12px; vertical-align: middle; border-radius: 2px; }
         .price-badge { background: rgba(0, 0, 0, 0.6); backdrop-filter: blur(5px); border: 1px solid rgba(255,255,255,0.1); }
         .scrollbar-hide::-webkit-scrollbar { display: none; }
@@ -98,10 +99,10 @@ $pageTitle = "Premium Tamil OTT";
         </div>
         
         <div class="flex items-center gap-4 md:gap-6">
-            <div class="hidden sm:flex items-center bg-white/5 border border-white/10 rounded-full px-4 py-1.5 gap-2 group focus-within:border-brand transition">
+            <form action="movies.php" method="GET" class="hidden sm:flex items-center bg-white/5 border border-white/10 rounded-full px-4 py-1.5 gap-2 group focus-within:border-brand transition">
                 <i class="fas fa-search text-gray-500 text-xs group-focus-within:text-brand"></i>
-                <input type="text" placeholder="Search films..." class="bg-transparent border-none outline-none text-xs w-40 placeholder:text-gray-600">
-            </div>
+                <input type="text" name="search" placeholder="Search films..." class="bg-transparent border-none outline-none text-xs w-40 placeholder:text-gray-600 text-white">
+            </form>
             <!-- Premium QR Scanner Button (Hidden on Mobile, handled by sticky bottom nav) -->
             <button onclick="openInAppScanner()" class="hidden md:flex items-center gap-2 bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 text-white px-5 py-2.5 rounded-full font-black text-xs uppercase tracking-widest shadow-lg shadow-purple-500/25 transition-all duration-300 hover:scale-105 active:scale-95">
                 <i class="fas fa-qrcode text-sm"></i>
